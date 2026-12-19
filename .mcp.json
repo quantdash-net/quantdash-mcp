@@ -1,0 +1,6 @@
+{
+  "quantdash": {
+    "command": "uvx",
+    "args": ["--from", "git+https://github.com/quantdash-net/quantdash-mcp.git@e283e7c7bc9d75a4fc2df4dada23ad032a5a9e86", "quantdash-mcp"]
+  }
+}

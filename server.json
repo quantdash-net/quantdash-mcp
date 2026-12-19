@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.quantdash-net/quantdash-mcp",
+  "description": "Read-only quotes, price history and market depth for mainland China, Hong Kong and US equities.",
+  "repository": {"url": "https://github.com/quantdash-net/quantdash-mcp", "source": "github"},
+  "version": "0.1.0",
+  "packages": [{
+    "registryType": "pypi",
+    "identifier": "quantdash-mcp",
+    "version": "0.1.0",
+    "transport": {"type": "stdio"},
+    "environmentVariables": [{
+      "name": "QUANTDASH_API_KEY",
+      "description": "Personal QuantDash API key",
+      "isRequired": true,
+      "isSecret": true,
+      "format": "string"
+    }]
+  }]
+}
