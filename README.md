@@ -1,20 +1,22 @@
 # QuantDash MCP · 本地只读行情
 
-<!-- profile-summary: 在 AI 客户端查行情、看五档盘口和对比股票 -->
+<!-- profile-summary: 从 PyPI 安装 8 个只读行情工具，在 AI 客户端查行情、看五档和对比股票 -->
 <!-- 项目功能变更时，同步核对并更新上方的主页简介。 -->
 
 <!-- mcp-name: io.github.quantdash-net/quantdash-mcp -->
 
 ## 直接接入 AI 客户端
 
-安装 [uv](https://docs.astral.sh/uv/) 和 Git，先用宿主的凭据设置向子进程提供 `QUANTDASH_API_KEY`。在支持 stdio 的客户端合并以下配置。首次启动联网拉取固定版本及依赖。核对来源后再允许启动。
+[PyPI](https://pypi.org/project/quantdash-mcp/) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=quantdash-mcp)
+
+安装 [uv](https://docs.astral.sh/uv/) 后可直接运行 `uvx quantdash-mcp`。服务通过标准输入输出等待客户端连接。用宿主的凭据设置向子进程提供 `QUANTDASH_API_KEY`。在支持 stdio 的客户端合并以下配置。首次启动联网下载软件包及依赖。核对来源后再允许启动。
 
 ```json
 {
   "mcpServers": {
     "quantdash": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/quantdash-net/quantdash-mcp.git@e283e7c7bc9d75a4fc2df4dada23ad032a5a9e86", "quantdash-mcp"]
+      "args": ["quantdash-mcp"]
     }
   }
 }
