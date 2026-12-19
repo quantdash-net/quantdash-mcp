@@ -51,3 +51,9 @@ python -m unittest
 每次最多 20 个代码。比较可能逐只调用；统计需标的池权限。查询时间不等于报价时间，注意空值、未收盘日线及跨市场日期差异。工具结果会交给宿主，勿在聊天中提供密钥。测试使用模拟响应。仅供研究，不交易。
 
 [获取个人 Key](https://quantdash.net/auth/register/?utm_source=github&utm_campaign=mcp) · [权限](https://quantdash.net/pricing/) · [文档](https://docs.quantdash.net/)
+
+## 许可与数据权限
+
+本仓库的代码和配套文档采用 [MIT 许可证](LICENSE)。允许商用、修改和再分发，复制全部或实质部分时请保留版权和许可声明。第三方依赖遵循各自许可。
+
+行情、API 访问权限和品牌使用权不在代码授权范围内。使用个人凭据并遵守数据提供方的条款。向第三方展示、转发或销售行情前，请单独确认相应数据授权。

@@ -1,6 +1,7 @@
 {
   "name": "quantdash-mcp",
   "version": "0.1.0",
+  "license": "MIT",
   "author": {"name": "QuantDash"},
   "description": "Read-only quotes, bars, depth and comparisons for mainland China, Hong Kong and US markets. Requires uv, Git and a personal QuantDash API key.",
   "homepage": "https://github.com/quantdash-net/quantdash-mcp"
