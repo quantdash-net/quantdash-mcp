@@ -31,7 +31,7 @@ python -m pip install .
 python -m unittest
 ```
 
-将客户端的启动命令设为虚拟环境中 quantdash-mcp 的绝对路径。也可配置如下，将路径换为实际路径。凭据通过宿主安全配置传入子进程环境变量 QUANTDASH_API_KEY。无需部署公网服务；未发布 PyPI。
+将客户端的启动命令设为虚拟环境中 quantdash-mcp 的绝对路径。也可配置如下，将路径换为实际路径。凭据通过宿主安全配置传入子进程环境变量 QUANTDASH_API_KEY。无需部署公网服务。
 
 ```json
 {"mcpServers":{"quantdash":{"command":"/absolute/path/.venv/bin/quantdash-mcp"}}}
