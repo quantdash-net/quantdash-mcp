@@ -5,6 +5,12 @@
 
 <!-- mcp-name: io.github.quantdash-net/quantdash-mcp -->
 
+## 在 VS Code 中安装
+
+先安装 [uv](https://docs.astral.sh/uv/)，再点击 [在 VS Code 中添加 QuantDash MCP 0.1.0](https://vscode.dev/redirect/mcp/install?name=quantdash&config=%7B%22command%22%3A%22uvx%22%2C%22args%22%3A%5B%22quantdash-mcp%3D%3D0.1.0%22%5D%2C%22env%22%3A%7B%22QUANTDASH_API_KEY%22%3A%22%24%7Binput%3Aquantdash-key%7D%22%7D%7D&inputs=%5B%7B%22type%22%3A%22promptString%22%2C%22id%22%3A%22quantdash-key%22%2C%22description%22%3A%22QuantDash%20API%20Key%22%2C%22password%22%3Atrue%7D%5D)。确认启动命令为 `uvx quantdash-mcp==0.1.0` 后再允许安装。首次启动时在 VS Code 的密码输入框填写个人 API Key，勿将密钥发到聊天或写入仓库。已配置同名服务时无需重复安装。
+
+没有 Key 可先[注册 QuantDash](https://quantdash.net/auth/register/?utm_source=github&utm_campaign=vscode-mcp)，实际行情范围取决于[账户权限](https://quantdash.net/pricing/)。可先在工具列表核对 `get_quotes` 和 `get_klines`，再查询行情。
+
 ## 直接接入 AI 客户端
 
 [PyPI](https://pypi.org/project/quantdash-mcp/) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=quantdash-mcp)
