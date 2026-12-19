@@ -24,6 +24,12 @@
 
 连接后应看到 8 个工具。先问「用 get_klines 查 00700.HK 最近 5 根日线，标注日期和币种，缺失字段请说明」。真实取数取决于个人权限。也可通过 [Claude Code 插件市场](https://github.com/quantdash-net/quantdash-skills) 安装，避免重复配置同一服务。
 
+## 在 Glama 查看项目
+
+[QuantDash MCP on Glama](https://glama.ai/mcp/servers/quantdash-net/quantdash-mcp) · [![QuantDash MCP server](https://glama.ai/mcp/servers/quantdash-net/quantdash-mcp/badges/score.svg)](https://glama.ai/mcp/servers/quantdash-net/quantdash-mcp)
+
+QuantDash provides eight read-only tools for mainland China, Hong Kong and US equities. Run locally with `uvx quantdash-mcp` over stdio. Live data requires a personal API key and market permissions.
+
 ## 源码安装
 
 在支持 stdio 的客户端查 A 股、ETF、港股和美股。Python 3.11+，克隆后在虚拟环境运行：
