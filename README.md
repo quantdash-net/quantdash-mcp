@@ -28,7 +28,7 @@
 }
 ```
 
-连接后应看到 8 个工具。先问「用 get_klines 查 00700.HK 最近 5 根日线，标注日期和币种，缺失字段请说明」。真实取数取决于个人权限。也可通过 [Claude Code 插件市场](https://github.com/quantdash-net/quantdash-skills) 安装，避免重复配置同一服务。
+连接后应看到 8 个工具。先问「用 get_klines 查 600519.SH 最近 5 根不复权日线，列出交易日期和收盘价」。能列出工具表示已连接，拿到非空日线才算取数成功。未配置 Key 时可先[免注册试用模拟行情](https://quantdash-marketlab.pages.dev/?template=api&utm_source=github)。港美股和按池查询需另核对权限。也可通过 [Claude Code 插件市场](https://github.com/quantdash-net/quantdash-skills) 安装，避免重复配置同一服务。
 
 ## 在 Glama 查看项目
 
